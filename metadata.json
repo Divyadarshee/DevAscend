@@ -1,0 +1,8 @@
+{
+  "name": "DevAscend",
+  "description": "An AI-powered developer coaching platform featuring algorithm coaching, interview practice, and resume operations.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
